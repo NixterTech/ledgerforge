@@ -1,0 +1,29 @@
+# LedgerForge CODEOWNERS
+#
+# Code owners are automatically requested for review when a pull request
+# modifies files covered by these rules.
+#
+# The LedgerForge Maintainers team is responsible for the project by default.
+
+* @NixterTech/ledgerforge-maintainers
+
+# Repository governance and automation
+/.github/ @NixterTech/ledgerforge-maintainers
+
+# Documentation
+/docs/ @NixterTech/ledgerforge-maintainers
+
+# Security and project governance
+/SECURITY.md @NixterTech/ledgerforge-maintainers
+/CONTRIBUTING.md @NixterTech/ledgerforge-maintainers
+/CODE_OF_CONDUCT.md @NixterTech/ledgerforge-maintainers
+/GOVERNANCE.md @NixterTech/ledgerforge-maintainers
+/MAINTAINERS.md @NixterTech/ledgerforge-maintainers
+/TRADEMARKS.md @NixterTech/ledgerforge-maintainers
+
+# Licensing and attribution
+/LICENSE @NixterTech/ledgerforge-maintainers
+/NOTICE @NixterTech/ledgerforge-maintainers
+
+# Explicitly protect CODEOWNERS ownership itself
+/.github/CODEOWNERS @NixterTech/ledgerforge-maintainers
