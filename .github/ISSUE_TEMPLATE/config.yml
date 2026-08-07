@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and community support
+    url: https://github.com/NixterTech/ledgerforge/discussions
+    about: Use Discussions for setup help, troubleshooting, and general questions.
+  - name: Security vulnerability
+    url: https://github.com/NixterTech/ledgerforge/security
+    about: Do not open a public issue for a security vulnerability.
